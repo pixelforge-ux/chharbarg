@@ -1,0 +1,21 @@
+{
+  "name": "چهار برگ سلطنتی",
+  "short_name": "چهار برگ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#d4af37",
+  "description": "بازی سنتی و جذاب چهار برگ ایرانی با گرافیک خیره کننده",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}
